@@ -18,5 +18,6 @@
   "token_endpoint_auth_method": "none",
   "token_endpoint_auth_methods_supported": [
     "none"
-  ]
+  ],
+  "logo_uri": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:713af61d-a852-4f95-a364-dbe120f45aa2/5a1f630c-2b35-4e83-9f10-7d59a90177ec/128"
 }
