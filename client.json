@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/aronans8/atlassian-mcp-client@main/client.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/aronans8/atlassian-mcp-client@v1/client.json",
   "client_name": "A Ronan",
   "client_uri": "https://opencode.ai",
   "application_type": "native",
